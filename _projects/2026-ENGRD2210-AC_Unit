@@ -1,10 +1,11 @@
 ---
 layout: project
-title: Pedestrian Bridge Design
-description: Proposing, Designing, and Analyzing a truss style bridge under real world circumstances
+title: AC Unit Redesign
+description: Analyzing an AC Unit using R-134a then switching it to R-1234yf
 technologies: 
   - pen and paper
-featured: true   # change to true to always show this project on your home page
+  - calculator
+featured: true   
 image: /assets/images/radio-machine-cad.jpg
 imagealt: 
 ---
