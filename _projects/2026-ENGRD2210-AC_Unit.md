@@ -17,7 +17,7 @@ imagealt: AC unit diagram from Autozone article "How Your Car’s AC Works".
 
 | Parameter | Specified Value |
 | :--- | :--- |
-|Evaporator cooling capacity, $\dot{Q}$<sub>e</sub><br>Evaporator saturation temperature, T<sub>e</sub><br>Condenser saturation temperature, T<sub>c</sub><br>Compressor inlet superheat<br>Condenser outlet subcooling<br>Compressor isentropic efficiency, η<sub>c</sub><br>Expansion valve |6.50 kW<br>5°C<br>50°C<br>0K<br>0K<br>0.75<br>Isenthalpic |
+|Evaporator cooling capacity, Q̇<sub>e</sub><br>Evaporator saturation temperature, T<sub>e</sub><br>Condenser saturation temperature, T<sub>c</sub><br>Compressor inlet superheat<br>Condenser outlet subcooling<br>Compressor isentropic efficiency, η<sub>c</sub><br>Expansion valve |6.50 kW<br>5°C<br>50°C<br>0K<br>0K<br>0.75<br>Isenthalpic |
 
 ━━━━━━━━━━ 
 
@@ -33,4 +33,10 @@ imagealt: AC unit diagram from Autozone article "How Your Car’s AC Works".
 | 3<br>(Saturated Liquid) | p<sub>3</sub> = 13.189 bar<br>T<sub>3</sub> = 50°C<br>h<sub>3</sub> = 121.465 kJ/kg | p<sub>3</sub> = 13.02 bar<br>T<sub>3</sub> = 50°C<br>h<sub>3</sub> = 269.85 kJ/kg |
 | 4<br>(Saturated Vapor) | p<sub>4</sub> = 3.626 bar<br>h<sub>4</sub> = h<sub>3</sub> = 121.465 kJ/kg<br>x<sub>4</sub> = 0.329 | p<sub>4</sub> = 3.73 bar<br>h<sub>4</sub> = h<sub>3</sub> = 269.85 kJ/kg<br>x<sub>4</sub> = 0.0.39585 |
 
+━━━━━━━━━━
+**Sample Calculations**
+
+$$
+x<sub>#</sub> = (s<sub>#</sub> - s<sub>f</sub>)/(s<sub>g</sub> - s<sub>f</sub>)
+$$
 
