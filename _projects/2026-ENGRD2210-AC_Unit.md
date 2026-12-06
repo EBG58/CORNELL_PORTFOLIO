@@ -13,9 +13,10 @@ imagealt: AC unit diagram from Autozone article "How Your Car’s AC Works".
 
 ━━━━━━━━━━ 
 
-<p 
-  <img src="assets/images/AC-UNIT-Figure.png" width="50%">
-</p>
+<img src="/assets/images/AC-UNIT-Figure.png" alt="Figure showing the design of the AC unit and the stages of the cycle" width="50%">
+
+
+![Figure showing the design of the AC unit and the stages of the cycle]({{ '/assets/images/AC-UNIT-Figure.png' | relative_url }})
 
 
 | State | R-134a | R-1234yf |
