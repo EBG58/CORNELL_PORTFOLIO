@@ -41,3 +41,20 @@ imagealt: AC unit diagram from Autozone article "How Your Car’s AC Works".
 
 **Sample Calculations**
 
+━━━━━━━━━━ 
+
+**Comparing Refridgerants**
+
+| Results | R-134a | R-1234yf | Percent Change |
+| :---: | :--- | :--- | :--- |
+| ṁ | 0.05031 kg/s | 0.06724 kg/s | 33.65% |
+| V̇<sub>c</sub> | 0.002830 m<sup>3</sup>/s | 0.0032342 m<sup>3</sup>/s | 14.5% |
+| Compressor Power | 1.79 kW | 1.9784 kW | 10.5% |
+| Cooling COP | 3.63 | 3.2855 | 9.49% |
+| condenser heat-rejection | 8.29 kW | 8.4784 kW | 2.27% |
+
+━━━━━━━━━━ 
+
+**Reflection**
+
+The new refrigerant is more efficient as seen by the fact that when comparing the results of just changing the refrigerant used and not changing the actual AC unit, it is clear that in every case the percent change is positive. This means that under the same conditions the new refrigerant R-1234yf, is able to exceed the old refrigerants work. Thus to keep the original stats of the AC unit, one would need to reduce the amount of new refrigerant used. 
