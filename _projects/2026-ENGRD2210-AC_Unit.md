@@ -34,9 +34,8 @@ imagealt: AC unit diagram from Autozone article "How Your Car’s AC Works".
 | 4<br>(Saturated Vapor) | p<sub>4</sub> = 3.626 bar<br>h<sub>4</sub> = h<sub>3</sub> = 121.465 kJ/kg<br>x<sub>4</sub> = 0.329 | p<sub>4</sub> = 3.73 bar<br>h<sub>4</sub> = h<sub>3</sub> = 269.85 kJ/kg<br>x<sub>4</sub> = 0.0.39585 |
 
 ━━━━━━━━━━
+
 **Sample Calculations**
 
-$$
-x_{num} = (s_{num} - s_{f})/(s_{g} - s_{f})
-$$
+$x_{num} = (s_{num} - s_{f})/(s_{g} - s_{f})$
 
