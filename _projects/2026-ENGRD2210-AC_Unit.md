@@ -41,6 +41,26 @@ imagealt: AC unit diagram from Autozone article "How Your Car’s AC Works".
 
 **Sample Calculations**
 
+x<sup>2s</sub> = s<sub>2s</sub> - s<sub>f</sub> / s<sub>g</sub> - s<sub>f</sub> 
+
+h<sup>2s</sub> = h<sup>f</sub> + x<sup>2s</sub> (h<sup>g</sub> - h<sup>f</sub> ) 
+
+η<sub>c</sub> = h<sub>2s</sub> - h<sub>1</sub> / h<sub>2</sub> - h<sub>1</sub>
+
+q<sub>e</sub> = h<sub>1</sub> - h<sub>4</sub> 
+
+ṁ = Q̇<sub>e</sub> / q<sub>e</sub>
+
+Ẇ <sub>c</sub> = ṁ (h<sup>2</sub> - h<sup>1</sub>)
+
+COP<sub>R</sub> = Q̇<sub>e</sub> / Ẇ <sub>c</sub>
+
+Q̇<sub>c</sub> = Q̇<sub>e</sub> + Ẇ <sub>c</sub>
+
+V̇ = ṁ (v<sub>1</sub>)
+
+% change = ((new - old) / old) * 100
+
 ━━━━━━━━━━ 
 
 **Comparing Refridgerants**
