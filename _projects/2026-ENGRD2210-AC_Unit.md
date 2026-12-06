@@ -13,8 +13,8 @@ imagealt: AC unit diagram from Autozone article "How Your Car’s AC Works".
 
 ━━━━━━━━━━ 
 
-<p align="center">
-  <img src="assets/images/AC-UNIT-Figure.png" alt="Centered image" width="50%">
+<p 
+  <img src="assets/images/AC-UNIT-Figure.png" width="50%">
 </p>
 
 
