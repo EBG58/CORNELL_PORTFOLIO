@@ -24,7 +24,7 @@ imagealt: Drawing of my pedestrian bridge design
 
 **Bridge Diagram**
 
-![Figure showing the design of the pedestrian bridge, the truss is shaped as a triangle with base length of 12m with a central vertical beam of length 3m and a centered diagonal beam between the end and the central beam connects to the top of the triangle.]({{ '/assets/images/Bridge_diagram.png' | relative_url }})
+![Figure showing the design of the pedestrian bridge, the truss is shaped as a triangle with base length of 12m with a central vertical beam of length 3m and a centered diagonal beam between the end and the central beam connects to the top of the triangle]({{ '/assets/images/Bridge_diagram.png' | relative_url }})
 
 
 ━━━━━━━━━━ 
@@ -38,6 +38,8 @@ imagealt: Drawing of my pedestrian bridge design
 ━━━━━━━━━━ 
 
 **FBD of each Pin**
+
+![Figure showing half of the pins of the truss as free body diagrams]({{ '/assets/images/Pin_FBDs.png' | relative_url }})
 
 
 ━━━━━━━━━━ 
