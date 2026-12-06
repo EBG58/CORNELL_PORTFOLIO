@@ -41,9 +41,9 @@ imagealt: AC unit diagram from Autozone article "How Your Car’s AC Works".
 
 **Sample Calculations**
 
-x<sup>2s</sub> = s<sub>2s</sub> - s<sub>f</sub> / s<sub>g</sub> - s<sub>f</sub> 
+x<sub>2s</sub> = s<sub>2s</sub> - s<sub>f</sub> / s<sub>g</sub> - s<sub>f</sub> 
 
-h<sup>2s</sub> = h<sup>f</sub> + x<sup>2s</sub> (h<sup>g</sub> - h<sup>f</sub> ) 
+h<sub>2s</sub> = h<sub>f</sub> + x<sub>2s</sub> (h<sub>g</sub> - h<sub>f</sub> ) 
 
 η<sub>c</sub> = h<sub>2s</sub> - h<sub>1</sub> / h<sub>2</sub> - h<sub>1</sub>
 
