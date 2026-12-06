@@ -51,7 +51,7 @@ q<sub>e</sub> = h<sub>1</sub> - h<sub>4</sub>
 
 ṁ = Q̇<sub>e</sub> / q<sub>e</sub>
 
-Ẇ <sub>c</sub> = ṁ (h<sup>2</sub> - h<sup>1</sub>)
+Ẇ <sub>c</sub> = ṁ (h<sub>2</sub> - h<sub>1</sub>)
 
 COP<sub>R</sub> = Q̇<sub>e</sub> / Ẇ <sub>c</sub>
 
