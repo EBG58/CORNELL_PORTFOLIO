@@ -13,11 +13,11 @@ imagealt: AC unit diagram from Autozone article "How Your Car’s AC Works".
 
 | Stage | R-134a | R-1234yf |
 | --- | --- | --- |
-| 1 | p<sub>1</sub> = 3.626 bar<br>T<sub>1</sub> = 5°C<br>h<sub>1</sub> = 250.665 kj/kg | p<sub>1</sub> |
-| 2 | p<sub>2s</sub> = 13.189 bar | p<sub>2s</sub> |
-| 2s | p<sub>2</sub> =  13.189 bar | p<sub>2</sub> |
-| 3 | p<sub>3</sub> = 13.189 bar | p<sub>3</sub> |
-| 4 | p<sub>4</sub> = 3.626 bar | p<sub>4</sub> |
+| 1 | p<sub>1</sub> = 3.626 bar<br>T<sub>1</sub> = 5°C<br>h<sub>1</sub> = 250.665 kJ/kg | p<sub>1</sub> |
+| 2 | p<sub>2s</sub> = 13.189 bar<br>h<sub>2s</sub> = 277.33 kJ/kg | p<sub>2s</sub> |
+| 2s | p<sub>2</sub> =  13.189 bar<br>h<sub>2</sub> = 286.22 kJ/kg | p<sub>2</sub> |
+| 3 | p<sub>3</sub> = 13.189 bar<br>T<sub>1</sub> = 50°C<br>h<sub>3</sub> = 121.465 kJ/kg | p<sub>3</sub> |
+| 4 | p<sub>4</sub> = 3.626 bar<br>h<sub>4</sub> = 121.465 kJ/kg | p<sub>4</sub> |
 
 
 ![Figure showing the design of the AC unit and the stages of the cycle]({{ '/assets/images/AC-UNIT-Figure.png' | relative_url }})
