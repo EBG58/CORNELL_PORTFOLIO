@@ -11,14 +11,16 @@ image: /assets/images/AUTOZONE_SCREENSHOT.png
 imagealt: AC unit diagram from Autozone article "How Your Car’s AC Works".
 ---
 
-| Command | Description |
-| --- | --- |
-| git status | List all new or modified files |
-| git diff | Show file differences that haven't been staged |
+| Stage | R-134a | R-1234yf |
+| --- | --- | --- |
+| 1 | p_1 | p_1 |
+| 2 | P_2 | p_2 |
+| 3 | p_3 | p_3 |
+| 4 | p_4 | p_4 |
 
 
-
+---
 image: /assets/images/AC-UNIT-Figure.png
 imagealt: Figure showing the design of the AC Unit and albels the different stages of the cycle.
-
+---
 
