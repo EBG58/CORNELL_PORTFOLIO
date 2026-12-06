@@ -33,7 +33,7 @@ imagealt: Drawing of my pedestrian bridge design
 
 | Parameter | Value |
 | :--- | :--- |
-| Total weight (N)<br>Mass (kg)<br>M max (kNm)<br>Stress Max<br>Shear Max<br>FoS (Stress) Min<br>FoS (Shear) Min<br>FoS Min | 1704.858<br>173.787772<br>45<br><br><br><br><br> |
+| Total weight (N)<br>Mass (kg)<br>M max (kNm)<br>Stress Max (Pa)<br>Shear Max (Pa)<br>FoS (Stress) Min<br>FoS (Shear) Min<br>FoS Min | 1704.858<br>173.787772<br>45<br><br><br><br><br> |
 
 ━━━━━━━━━━ 
 
