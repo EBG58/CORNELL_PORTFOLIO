@@ -3,18 +3,20 @@ layout: project
 title: AC Unit Redesign
 description: Analyzing an AC Unit using R-134a then switching it to R-1234yf
 technologies: 
-  - pen and paper
+  - pen
+  - paper
   - calculator
 featured: true   
 image: /assets/images/AUTOZONE_SCREENSHOT.png
 imagealt: AC unit diagram from Autozone article "How Your Car’s AC Works"
 ---
 
+---
 | Left | Center | Right |
 | :--- | :---: | ---: |
 | Text | Text | Text |
 | Data | Data | Data |
-
+---
 
 ---
 image: /assets/images/AC-UNIT-Figure.png
