@@ -21,7 +21,11 @@ imagealt: AC unit diagram from Autozone article "How Your Car’s AC Works".
 
 ━━━━━━━━━━ 
 
+**Cycle Diagram**
+
 ![Figure showing the design of the AC unit and the stages of the cycle, state 1 enters compressor then moves through condenser to expansion valve and finally returns to compressor to finish the cycle.]({{ '/assets/images/AC-UNIT-Figure.png' | relative_url }})
+
+━━━━━━━━━━ 
 
 **State Table**
 
@@ -36,20 +40,4 @@ imagealt: AC unit diagram from Autozone article "How Your Car’s AC Works".
 ━━━━━━━━━━
 
 **Sample Calculations**
-
-<script>
-  MathJax = {
-    tex: {
-      inlineMath: [['$', '$'], ['\\(', '\\)']],
-      displayMath: [['$$', '$$'], ['\\[', '\\]']]
-    }
-  };
-</script>
-<script id="MathJax-script" async src="https://jsdelivr.net"></script>
-
-This renders inline: $\sqrt{3x-1}+(1+x)^2$
-
-$$
-x = \frac{-b \pm \sqrt{b^2-4ac}}{2a}
-$$
 
