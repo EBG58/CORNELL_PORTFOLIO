@@ -37,6 +37,16 @@ imagealt: AC unit diagram from Autozone article "How Your Car’s AC Works".
 
 **Sample Calculations**
 
+<script>
+  MathJax = {
+    tex: {
+      inlineMath: [['$', '$'], ['\\(', '\\)']],
+      displayMath: [['$$', '$$'], ['\\[', '\\]']]
+    }
+  };
+</script>
+<script id="MathJax-script" async src="https://jsdelivr.net"></script>
+
 This renders inline: $\sqrt{3x-1}+(1+x)^2$
 
 $$
