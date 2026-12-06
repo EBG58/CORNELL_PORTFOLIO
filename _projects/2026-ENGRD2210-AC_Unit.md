@@ -14,7 +14,7 @@ imagealt: AC unit diagram from Autozone article "How Your Car’s AC Works".
 | Stage | R-134a | R-1234yf |
 | --- | --- | --- |
 | 1 | p<sub>1</sub> = 3.626 bar<br>T<sub>1</sub> = 5°C<br>h<sub>1</sub> = 250.665 kJ/kg<br>s<sub>1</sub> = 0.91595 kJ/kgK<br>v<sub>1</sub> = 0.05625 m<sup>3</sup>/kg | p<sub>1</sub> = 3.73 bar<br>T<sub>1</sub> = 5°C<br>h<sub>1</sub> = 366.52 kJ/kg<br>s<sub>1</sub> = 1.5987 kJ/kgK<br>v<sub>1</sub> = 0.0481 m<sup>3</sup>/kg|
-| 2s | p<sub>2s</sub> = p<sub>1</sub> = 13.189 bar<br>h<sub>2s</sub> = 277.33 kJ/kg<br>s<sub>2s</sub> = s<sub>1</sub> = 0.91595 kJ/kgK | p<sub>2s</sub> |
+| 2s | p<sub>2s</sub> = p<sub>1</sub> = 13.189 bar<br>h<sub>2s</sub> = 277.33 kJ/kg<br>s<sub>2s</sub> = s<sub>1</sub> = 0.91595 kJ/kgK | p<sub>2s</sub> = p<sub>1</sub> = 3.73 bar<br>h<sub>2s</sub> = 388.5875 kJ/kg<br>s<sub>2s</sub> = s<sub>1</sub> = 1.5987 kJ/kgK |
 | 2 | p<sub>2</sub> =  13.189 bar<br>h<sub>2</sub> = 286.22 kJ/kg | p<sub>2</sub> |
 | 3 | p<sub>3</sub> = 13.189 bar<br>T<sub>3</sub> = 50°C<br>h<sub>3</sub> = 121.465 kJ/kg | p<sub>3</sub> |
 | 4 | p<sub>4</sub> = 3.626 bar<br>h<sub>4</sub> = 121.465 kJ/kg<br>x<sub>4</sub> = 0.329 | p<sub>4</sub> |
