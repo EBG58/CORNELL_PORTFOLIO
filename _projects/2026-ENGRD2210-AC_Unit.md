@@ -37,16 +37,6 @@ imagealt: AC unit diagram from Autozone article "How Your Car’s AC Works".
 
 **Sample Calculations**
 
-<script>
-  window.MathJax = {
-    tex: {
-      inlineMath: [['$', '$']],
-      displayMath: [['$$', '$$']]
-    }
-  };
-</script>
-<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
-
 $$
 x_{\mathrm{num}} = \frac{s_{\mathrm{num}} - s_f}{s_g - s_f}
 $$
