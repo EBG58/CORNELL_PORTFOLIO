@@ -11,6 +11,10 @@ image: /assets/images/AUTOZONE_SCREENSHOT.png
 imagealt: AC unit diagram from Autozone article "How Your Car’s AC Works".
 ---
 
+━━━━━━━━━━ 
+
+![Figure showing the design of the AC unit and the stages of the cycle]({{ '/assets/images/AC-UNIT-Figure.png' | relative_url }})
+
 | State | R-134a | R-1234yf |
 | :---: | :--- | :--- |
 | 1<br>(Saturated Vapor) | p<sub>1</sub> = 3.626 bar<br>T<sub>1</sub> = 5°C<br>h<sub>1</sub> = 250.665 kJ/kg<br>s<sub>1</sub> = 0.91595 kJ/kgK<br>v<sub>1</sub> = 0.05625 m<sup>3</sup>/kg<br>$\dot{V}$<sub>1</sub> = 0.002830 m<sup>3</sup>/s | p<sub>1</sub> = 3.73 bar<br>T<sub>1</sub> = 5°C<br>h<sub>1</sub> = 366.52 kJ/kg<br>s<sub>1</sub> = 1.5987 kJ/kgK<br>v<sub>1</sub> = 0.0481 m<sup>3</sup>/kg<br>$\dot{V}$<sub>1</sub> = 0.0032342 m<sup>3</sup>/s|
@@ -20,4 +24,3 @@ imagealt: AC unit diagram from Autozone article "How Your Car’s AC Works".
 | 4<br>(Saturated Vapor) | p<sub>4</sub> = 3.626 bar<br>h<sub>4</sub> = h<sub>3</sub> = 121.465 kJ/kg<br>x<sub>4</sub> = 0.329 | p<sub>4</sub> = 3.73 bar<br>h<sub>4</sub> = h<sub>3</sub> = 269.85 kJ/kg<br>x<sub>4</sub> = 0.0.39585 |
 
 
-![Figure showing the design of the AC unit and the stages of the cycle]({{ '/assets/images/AC-UNIT-Figure.png' | relative_url }})
