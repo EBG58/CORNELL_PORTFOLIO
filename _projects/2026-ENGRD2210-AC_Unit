@@ -6,6 +6,8 @@ technologies:
   - pen and paper
   - calculator
 featured: true   
+image: /assets/images/
+imagealt: 
+---
 image: /assets/images/AC-UNIT-Figure.png
 imagealt: Figure showing the design of the AC Unit
----
