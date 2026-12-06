@@ -13,10 +13,10 @@ imagealt: AC unit diagram from Autozone article "How Your Car’s AC Works".
 
 | Stage | R-134a | R-1234yf |
 | --- | --- | --- |
-| 1 | p_1 | p_1 |
-| 2 | P_2 | p_2 |
-| 3 | p_3 | p_3 |
-| 4 | p_4 | p_4 |
+| 1 | p<sub>1</sub> | p<sub>1</sub> |
+| 2 | p<sub>2</sub> | p<sub>2</sub> |
+| 3 | p<sub>3</sub> | p<sub>3</sub> |
+| 4 | p<sub>4</sub> | p<sub>4</sub> |
 
 
 ![Figure showing the design of the AC unit and the stages of the cycle]({{ '/assets/images/AC-UNIT-Figure.png' | relative_url }})
