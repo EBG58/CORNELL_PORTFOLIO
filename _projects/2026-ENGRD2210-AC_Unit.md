@@ -37,6 +37,9 @@ imagealt: AC unit diagram from Autozone article "How Your Car’s AC Works".
 
 **Sample Calculations**
 
+This renders inline: $\sqrt{3x-1}+(1+x)^2$
+
 $$
-x_{\mathrm{num}} = \frac{s_{\mathrm{num}} - s_f}{s_g - s_f}
+x = \frac{-b \pm \sqrt{b^2-4ac}}{2a}
 $$
+
