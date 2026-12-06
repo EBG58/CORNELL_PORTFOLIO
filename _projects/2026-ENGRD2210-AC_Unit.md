@@ -19,8 +19,4 @@ imagealt: AC unit diagram from Autozone article "How Your Car’s AC Works".
 | 4 | p_4 | p_4 |
 
 
----
-image: /assets/images/AC-UNIT-Figure.png
-imagealt: Figure showing the design of the AC Unit and albels the different stages of the cycle.
----
-
+![Figure showing the design of the AC unit and the stages of the cycle]({{ '/assets/images/AC-UNIT-Figure.png' | relative_url }})
