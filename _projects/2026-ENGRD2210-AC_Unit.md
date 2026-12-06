@@ -37,6 +37,6 @@ imagealt: AC unit diagram from Autozone article "How Your Car’s AC Works".
 **Sample Calculations**
 
 $$
-x<sub>num</sub> = (s<sub>num</sub> - s<sub>f</sub>)/(s<sub>g</sub> - s<sub>f</sub>)
+x_{num} = (s_{num} - s_{f})/(s_{g} - s_{f})
 $$
 
