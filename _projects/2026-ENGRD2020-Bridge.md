@@ -8,6 +8,6 @@ technologies:
   - calculator
   - and excel
 featured: true   # change to true to always show this project on your home page
-image: /assets/images/
+image: /assets/images/Bridge Image.png
 imagealt: 
 ---
