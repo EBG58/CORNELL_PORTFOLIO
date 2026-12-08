@@ -32,6 +32,10 @@ imagealt: Drawing of my pedestrian bridge design
 
 **Assumptions**
 
+ * All members are straight and homogenous
+ * all joints are pins
+ * all applied loads occur at joints
+ * trusses are rigid
 
 ━━━━━━━━━━ 
 
