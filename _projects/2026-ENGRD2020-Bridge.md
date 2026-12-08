@@ -22,6 +22,11 @@ imagealt: Drawing of my pedestrian bridge design
 
 ━━━━━━━━━━ 
 
+**Assumptions**
+
+
+━━━━━━━━━━ 
+
 **Bridge Diagram**
 
 ![Figure showing the design of the pedestrian bridge, the truss is shaped as a triangle with base length of 12m with a central vertical beam of length 3m and a centered diagonal beam between the end and the central beam connects to the top of the triangle]({{ '/assets/images/Bridge_diagram.png' | relative_url }})
@@ -47,31 +52,35 @@ imagealt: Drawing of my pedestrian bridge design
 **Analysis by Member**
 
 | Member | Length (m) | Cross Sectional <br>Area (m<sup>2</sup>) | Weight (N) | Load (kN) | Sense |
-| AB | 6.708 | 0.060 | 309.919 | -1.160 | Compression |
-| BD | 4.243 | 0.060 | 196.010 | 0.126 | Tension |
-| BE | 3.000 | 0.060 | 138.600 | 0.190 | Tension |
-| BF | 4.243 | 0.060 | 196.010 | 0.126 | Tension |
-| BC | 6.708 | 0.060 | 309.919 | -1.160 | Compression |
-| AD | 3.000 | 0.060 | 138.600 | 1.005 | Tension |
-| DE | 3.000 | 0.060 | 138.600 | 0.916 | Tension |
-| EF | 3.000 | 0.060 | 138.600 | 0.916 | Tension |
-| FC | 3.000 | 0.060 | 138.600 | 1.005 | Tension |
+| AB |  |
+| BD |  |
+| BE |  |
+| BF |  |
+| BC |  |
+| AD |  |
+| DE |  |
+| EF |  |
+| FC |  |
 
 ━━━━━━━━━━ 
 
 **Safety Analysis**
 
-| Member | M<sub>max</sub> (kN) | Stress (kPa) | Factor of <br>safety (Stress) | Shear Avg (kPa) | Factor of <br>Safety (Shear) | 
-| AB | 0.000 |  |  |  |  |
-| BD | 0.000 |  |  |  |  |
-| BE | 0.000 |  |  |  |  |
-| BF | 0.000 |  |  |  |  |
-| BC | 0.000 |  |  |  |  |
-| AD | 2.813 |  |  |  |  |
-| DE | 2.813 |  |  |  |  |
-| EF | 2.813 |  |  |  |  |
-| FC | 2.813 |  |  |  |  |
+| Member | Stress (kPa) | Factor of <br>safety (Stress) | Shear Avg (kPa) | Factor of <br>Safety (Shear) | 
+| AB |  |
+| BD |  |
+| BE |  |
+| BF |  |
+| BC |  |
+| AD |  |
+| DE |  |
+| EF |  |
+| FC |  |
 
 ━━━━━━━━━━ 
 
 **Sample Calculations**
+
+━━━━━━━━━━ 
+
+**Reflection**
