@@ -146,6 +146,7 @@ Pin E:
 
 **Reflection**
 
+The truss I designed is unnecessarily sturdy for the required circumstances. The smallest size of wood that can be purchased to build this bridge is a 2x4, so I chose that size to reduce as much weight as possible from my truss. Since this truss is symmetrical along pin B and symmetrical from one side to the other, I only needed to analyze a quarter of the whole truss. Since pins do not resist rotation, my assumption of pin joints means that I could not analyze individual moments in each member, so I analyzed shear and bending in the bottom beam of the bridge treating it as a single 12 meter long beam.
 
 
 
