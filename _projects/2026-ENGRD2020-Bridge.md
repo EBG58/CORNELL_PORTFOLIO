@@ -16,9 +16,17 @@ imagealt: Drawing of my pedestrian bridge design
 
 **Fixed Design Requirements**
 
-| Parameter | Specified Value |
-| :--- | :--- |
-|  |  |
+| Parameter | Specified Value | Units |
+| :--- | :--- | :--- |
+| Bridge Span | 12 | m |
+| Truss Height Maximum | 3 | m |
+| Truss Height Minimum |  2| m |
+| Bridge Width | 2 | m |
+| Maximum Vertical Load | 30 | kN |
+| Minimum Factor of Safety | 2 | n/a |
+| Maximum Allowable Vertical Deflection | 25 | mm |
+| Support Conditions | pin and roller | n/a |
+| Structural Configuration | planar, pin-jointed truss | n/a |
 
 ━━━━━━━━━━ 
 
@@ -38,7 +46,19 @@ imagealt: Drawing of my pedestrian bridge design
 
 | Parameter | Value |
 | :--- | :--- |
-| Total weight (N)<br>Mass (kg)<br>M max (kNm)<br>Stress Max (Pa)<br>Shear Max (Pa)<br>FoS [Stress] Min<br>FoS [Shear] Min<br>FoS Min | 1704.858<br>173.787772<br>45<br><br><br><br><br> |
+| Total weight (N) | 7427.9 |
+|Mass (kg) | 757.2 | 
+
+━━━━━━━━━━
+
+**Material Data**
+
+| Western White Pine |
+| Specific Weight (kg/m<sup>3</sup>) | 390 |
+| Tensile Yield Strength (MPa) | 34.8 |
+| Shear Yield Strength (MPa) | 7.2 |
+| Modulus of Elasticity (GPa) | 10.07 |
+| Modulus of Rigidity (GPa) | 64 |
 
 ━━━━━━━━━━ 
 
