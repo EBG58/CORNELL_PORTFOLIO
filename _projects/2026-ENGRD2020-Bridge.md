@@ -91,7 +91,7 @@ imagealt: Drawing of my pedestrian bridge design
 
 **Safety Analysis by Member**
 
-| Member | Stress (kPa) | Factor of <br>safety (Stress) x10<sup>-6</sup> |
+| Member | Stress (kPa) | Factor of safety (Stress) x10<sup>-6</sup> |
  :--- | :--- | :--- |
 | AB | -9.662 | 3.602 | 
 | BD | 1.192 | 29.189 | 
