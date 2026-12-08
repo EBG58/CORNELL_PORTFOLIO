@@ -112,9 +112,9 @@ imagealt: Drawing of my pedestrian bridge design
 | M<sub>max</sub> (kNm) | 45.0 |
 | Stress Max (kPa) | 9.7 |
 | Shear Max (kN) | 15.0 |
-| FoS (Stress) Min | 3601.7 |
-| FoS (Shear) Min | 480.0 |
-| FoS Min | 480.0 |
+| Factor of Safety (Stress) Min | 3601.7 |
+| Factor of Safety (Shear) Min | 480.0 |
+| Factor of Safety Min | 480.0 |
 
 ━━━━━━━━━━ 
 
