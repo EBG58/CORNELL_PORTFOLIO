@@ -55,6 +55,7 @@ imagealt: Drawing of my pedestrian bridge design
 **Analysis by Member**
 
 | Member | Length (m) | Cross Sectional <br>Area (m<sup>2</sup>) | Weight (N) | Load (kN) | Sense |
+| :--- | :--- | :--- | :--- | :--- | :--- |
 | AB | 6.708 | 0.516 | 1350.294 | -4.987 | Compression | 
 | BD | 4.243 | 0.516 | 854.001 | 0.615 | Tension | 
 | BE | 3.000 | 0.516 | 603.870 | 1.035 | Tension | 
@@ -70,6 +71,7 @@ imagealt: Drawing of my pedestrian bridge design
 **Safety Analysis by Member**
 
 | Member | Stress (kPa) | Factor of <br>safety (Stress) x10<sup>-6</sup> |
+ :--- | :--- | :--- |
 | AB | -9.662 | 3.602 | 
 | BD | 1.192 | 29.189 | 
 | BE | 2.004 | 17.361 | 
