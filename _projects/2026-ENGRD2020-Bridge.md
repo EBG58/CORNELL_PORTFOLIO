@@ -84,6 +84,7 @@ imagealt: Drawing of my pedestrian bridge design
 
 **Safety Analysis of Full Truss**
 
+| :--- | :--- |
 | M max (kNm) | 45.0 |
 | Stress Max (kPa) | 9.7 |
 | Shear Max (kN) | 15.0 |
