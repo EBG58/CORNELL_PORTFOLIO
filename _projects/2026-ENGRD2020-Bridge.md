@@ -54,6 +54,7 @@ imagealt: Drawing of my pedestrian bridge design
 **Material Data**
 
 | Western White Pine |  |
+| :--- | :--- |
 | Specific Weight (kg/m<sup>3</sup>) | 390 |
 | Tensile Yield Strength (MPa) | 34.8 |
 | Shear Yield Strength (MPa) | 7.2 |
