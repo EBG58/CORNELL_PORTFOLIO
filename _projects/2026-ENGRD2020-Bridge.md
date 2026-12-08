@@ -60,6 +60,9 @@ imagealt: Drawing of my pedestrian bridge design
 | Shear Yield Strength (MPa) | 7.2 |
 | Modulus of Elasticity (GPa) | 10.07 |
 | Modulus of Rigidity (GPa) | 64 |
+| Length (cm) | 10.16 |
+| Width (cm) | 5.08 |
+| Area (m<sup>2</sup>) | 0.516 |
 
 ━━━━━━━━━━ 
 
