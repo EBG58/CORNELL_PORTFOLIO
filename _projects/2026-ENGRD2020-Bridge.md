@@ -33,16 +33,15 @@ imagealt: Drawing of my pedestrian bridge design
 **Assumptions**
 
  * All members are straight and homogenous
- * all joints are pins
- * all applied loads occur at joints
- * trusses are rigid
+ * All joints are pins
+ * All applied loads occur at joints
+ * Trusses are rigid
 
 ━━━━━━━━━━ 
 
 **Bridge Diagram**
 
 ![Figure showing the design of the pedestrian bridge, the truss is shaped as a triangle with base length of 12m with a central vertical beam of length 3m and a centered diagonal beam between the end and the central beam connects to the top of the triangle]({{ '/assets/images/Bridge_diagram.png' | relative_url }})
-
 
 ━━━━━━━━━━ 
 
@@ -77,6 +76,29 @@ imagealt: Drawing of my pedestrian bridge design
 ━━━━━━━━━━ 
 
 **Sample Calculations**
+
+Pin A:
+
+∑F<sub>y</sub> = 0 = -30/8 + 15 + W<sub>truss</sub>/2 + AB<sub>y</sub> - (1/2)W<sub>AB</sub> - (1/2)W<sub>BF</sub>
+
+∑F<sub>x</sub> = 0 = AD + AB<sub>x</sub>
+
+Pin B:
+
+∑F<sub>y</sub> = 0 = -AB<sub>y</sub> - BD<sub>y</sub> - BE - BF - BC - (1/2)W<sub>AB</sub> - (1/2)W<sub>BD</sub> - (1/2)W<sub>BE</sub> - (1/2)W<sub>BC</sub> - (1/2)W<sub>BF</sub>
+
+∑F<sub>x</sub> = 0 = -AB<sub>x</sub> - BD<sub>x</sub> + BF<sub>x</sub> + BC<sub>x</sub>
+
+Pin D:
+
+∑F<sub>y</sub> = 0 = -30/4 + BD<sub>y</sub> - (1/2)W<sub>AD</sub> - (1/2)W<sub>BD</sub> - (1/2)W<sub>DE</sub> 
+∑F<sub>x</sub> = 0 = -AD + DE + BD<sub>x</sub>
+
+Pin E:
+
+∑F<sub>y</sub> = 0 = -30/4 + BE - (1/2)W<sub>DE</sub> - (1/2)W<sub>BE</sub> - (1/2)W<sub>DE</sub> - (1/2)W<sub>EF</sub>
+
+∑F<sub>x</sub> = 0 = -DE + EF
 
 ━━━━━━━━━━ 
 
@@ -123,3 +145,9 @@ imagealt: Drawing of my pedestrian bridge design
 ━━━━━━━━━━ 
 
 **Reflection**
+
+
+
+
+
+
